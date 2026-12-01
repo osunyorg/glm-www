@@ -51,6 +51,10 @@ from = "/personnes/index.html"
 to = "/equipes/"
 
 [[redirects]]
+from = "/actualites/2026-12-01-marseille-quatre-jeunes-condamnes-pour-lagression-dune-personne-quils-soupconnaient-detre-une-balanc/index.html"
+to = "/actualites/2022-02-04-marseille-quatre-jeunes-condamnes-pour-lagression-dune-personne-quils-soupconnaient-detre-une-balanc/"
+
+[[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
 to = "/equipes/equipe-editoriale/"
 
